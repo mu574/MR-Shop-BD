@@ -1,0 +1,6 @@
+{
+  "name": "MR Shop BD",
+  "description": "A highly professional, modern, and fully responsive E-commerce catalog website for MR Shop BD with automated WhatsApp order checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
